@@ -1,4 +1,4 @@
-package com.techai.ai.spring_ai_first.model;
+package com.techai.ai.learning.model;
 
 import lombok.Data;
 

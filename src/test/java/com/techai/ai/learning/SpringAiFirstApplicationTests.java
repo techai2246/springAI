@@ -1,4 +1,4 @@
-package com.techai.ai.spring_ai_first;
+package com.techai.ai.learning;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

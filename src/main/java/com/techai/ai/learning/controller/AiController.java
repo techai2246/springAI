@@ -1,7 +1,7 @@
-package com.techai.ai.spring_ai_first.controller;
+package com.techai.ai.learning.controller;
 
-import com.techai.ai.spring_ai_first.model.Request;
-import com.techai.ai.spring_ai_first.service.AiService;
+import com.techai.ai.learning.model.Request;
+import com.techai.ai.learning.service.AiService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.PostMapping;

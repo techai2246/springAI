@@ -1,4 +1,4 @@
-package com.techai.ai.spring_ai_first.service;
+package com.techai.ai.learning.service;
 
 import lombok.AllArgsConstructor;
 import org.springframework.ai.chat.model.ChatModel;

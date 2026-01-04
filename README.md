@@ -2023,7 +2023,7 @@ Validation    Handling    Logic       Integration
 
 #### 1. Create new Model/DTO
 ```java
-// src/main/java/com/techai/ai/spring_ai_first/model/
+// src/main/java/com/techai/ai/learning/model/
 @Data
 public class AdvancedRequest {
     @NotNull

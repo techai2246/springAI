@@ -1,4 +1,4 @@
-package com.techai.ai.spring_ai_first;
+package com.techai.ai.learning;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
